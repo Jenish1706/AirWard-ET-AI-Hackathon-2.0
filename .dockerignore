@@ -1,0 +1,9 @@
+**/__pycache__
+**/venv
+**/node_modules
+frontend
+.git
+data/cases
+# Older winters are used for training only
+data/past
+docs

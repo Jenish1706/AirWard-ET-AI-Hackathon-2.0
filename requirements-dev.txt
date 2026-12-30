@@ -1,0 +1,7 @@
+# Tests, training and data download.
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+requests==2.34.2
+h5py>=3.10      # experiments/fetch_fires.py
+Pillow>=10      # experiments/draw_architecture.py

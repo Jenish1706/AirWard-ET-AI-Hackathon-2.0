@@ -1,0 +1,11 @@
+date,stage,action,source,measure
+2019-11-04,3,invoked,https://www.onmanorama.com/news/india/2019/12/09/sc-allows-construction-activities-in-delhi-ncr-from-6am-to-6pm.html,Supreme Court construction ban
+2021-11-16,3,invoked,https://www.tribuneindia.com/news/delhi/caqm-lifts-curbs-on-construction-work-in-delhi-ncr-truck-entry-in-national-capital-352500,CAQM construction ban
+2021-12-20,3,revoked,https://www.tribuneindia.com/news/delhi/caqm-lifts-curbs-on-construction-work-in-delhi-ncr-truck-entry-in-national-capital-352500,CAQM construction ban
+2022-10-29,3,invoked,https://grapinfo.com/grap-orders.php,GRAP Stage III
+2022-11-03,4,invoked,https://grapinfo.com/grap-orders.php,GRAP Stage IV
+2022-11-06,4,revoked,https://grapinfo.com/grap-orders.php,GRAP Stage IV
+2022-11-14,3,revoked,https://grapinfo.com/grap-orders.php,GRAP Stage III
+2022-12-04,3,invoked,https://grapinfo.com/grap-orders.php,GRAP Stage III
+2022-12-07,3,revoked,https://grapinfo.com/grap-orders.php,GRAP Stage III
+2022-12-30,3,invoked,https://grapinfo.com/grap-orders.php,GRAP Stage III

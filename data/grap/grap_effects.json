@@ -1,0 +1,928 @@
+{
+ "method": "Difference-in-differences, Delhi vs Punjab/Chandigarh monitors, weather removed, with a placebo test",
+ "winters": "2018-2022 and 2025-2026 (2023-2024 missing from the archive)",
+ "delhi_stations": 40,
+ "comparison_stations": 17,
+ "results": {
+  "PM2.5": {
+   "3": {
+    "summary": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 5.6,
+      "ordinary_dates_range_pct": [
+       -17.6,
+       23.2
+      ],
+      "p_value": 0.691,
+      "smallest_detectable_change_pct": 29.2
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -8.6,
+      "ordinary_dates_range_pct": [
+       -17.6,
+       23.2
+      ],
+      "p_value": 0.413,
+      "smallest_detectable_change_pct": 29.2
+     }
+    },
+    "events": [
+     {
+      "date": "2021-11-16",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 3.1,
+      "raw_delhi_change_pct": 0.5
+     },
+     {
+      "date": "2025-11-11",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 9.5,
+      "raw_delhi_change_pct": 10.1
+     },
+     {
+      "date": "2025-11-26",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 25.3,
+      "raw_delhi_change_pct": -12.5
+     },
+     {
+      "date": "2025-12-13",
+      "action": "invoked",
+      "stage": 4,
+      "change_pct": 71.2,
+      "raw_delhi_change_pct": 64.2
+     },
+     {
+      "date": "2025-12-24",
+      "action": "revoked",
+      "stage": 4,
+      "change_pct": -27.2,
+      "raw_delhi_change_pct": -16.3
+     },
+     {
+      "date": "2026-01-02",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -7.3,
+      "raw_delhi_change_pct": -42.0
+     },
+     {
+      "date": "2026-11-06",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -35.7,
+      "raw_delhi_change_pct": 11.1
+     },
+     {
+      "date": "2026-11-17",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -17.4,
+      "raw_delhi_change_pct": -16.8
+     }
+    ],
+    "placebo_dates": 450
+   },
+   "7": {
+    "summary": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 0.3,
+      "ordinary_dates_range_pct": [
+       -15.8,
+       19.0
+      ],
+      "p_value": 0.963,
+      "smallest_detectable_change_pct": 25.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -9.6,
+      "ordinary_dates_range_pct": [
+       -15.8,
+       19.0
+      ],
+      "p_value": 0.3,
+      "smallest_detectable_change_pct": 25.6
+     }
+    },
+    "events": [
+     {
+      "date": "2021-11-16",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -3.6,
+      "raw_delhi_change_pct": -27.0
+     },
+     {
+      "date": "2025-11-11",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -9.2,
+      "raw_delhi_change_pct": 33.4
+     },
+     {
+      "date": "2025-11-26",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 16.8,
+      "raw_delhi_change_pct": -19.7
+     },
+     {
+      "date": "2025-12-13",
+      "action": "invoked",
+      "stage": 4,
+      "change_pct": 36.9,
+      "raw_delhi_change_pct": 58.6
+     },
+     {
+      "date": "2025-12-24",
+      "action": "revoked",
+      "stage": 4,
+      "change_pct": -14.7,
+      "raw_delhi_change_pct": -0.1
+     },
+     {
+      "date": "2026-01-02",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -17.9,
+      "raw_delhi_change_pct": -41.3
+     },
+     {
+      "date": "2026-11-06",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -15.5,
+      "raw_delhi_change_pct": 52.3
+     },
+     {
+      "date": "2026-11-17",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -18.3,
+      "raw_delhi_change_pct": -29.5
+     }
+    ],
+    "placebo_dates": 451
+   }
+  },
+  "PM10": {
+   "3": {
+    "summary": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": -1.4,
+      "ordinary_dates_range_pct": [
+       -17.1,
+       21.1
+      ],
+      "p_value": 0.87,
+      "smallest_detectable_change_pct": 27.8
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 0.1,
+      "ordinary_dates_range_pct": [
+       -17.1,
+       21.1
+      ],
+      "p_value": 0.983,
+      "smallest_detectable_change_pct": 27.8
+     }
+    },
+    "events": [
+     {
+      "date": "2021-11-16",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 13.7,
+      "raw_delhi_change_pct": 0.5
+     },
+     {
+      "date": "2025-11-11",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -5.8,
+      "raw_delhi_change_pct": 10.1
+     },
+     {
+      "date": "2025-11-26",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 24.6,
+      "raw_delhi_change_pct": -9.2
+     },
+     {
+      "date": "2025-12-13",
+      "action": "invoked",
+      "stage": 4,
+      "change_pct": 40.6,
+      "raw_delhi_change_pct": 28.0
+     },
+     {
+      "date": "2025-12-24",
+      "action": "revoked",
+      "stage": 4,
+      "change_pct": -14.6,
+      "raw_delhi_change_pct": -12.3
+     },
+     {
+      "date": "2026-01-02",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -3.9,
+      "raw_delhi_change_pct": -37.0
+     },
+     {
+      "date": "2026-11-06",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -37.3,
+      "raw_delhi_change_pct": -4.2
+     },
+     {
+      "date": "2026-11-17",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -1.8,
+      "raw_delhi_change_pct": -6.7
+     }
+    ],
+    "placebo_dates": 448
+   },
+   "7": {
+    "summary": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 1.2,
+      "ordinary_dates_range_pct": [
+       -14.0,
+       15.5
+      ],
+      "p_value": 0.881,
+      "smallest_detectable_change_pct": 22.3
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -1.9,
+      "ordinary_dates_range_pct": [
+       -14.0,
+       15.5
+      ],
+      "p_value": 0.847,
+      "smallest_detectable_change_pct": 22.3
+     }
+    },
+    "events": [
+     {
+      "date": "2021-11-16",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 5.5,
+      "raw_delhi_change_pct": -20.7
+     },
+     {
+      "date": "2025-11-11",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -5.2,
+      "raw_delhi_change_pct": 31.9
+     },
+     {
+      "date": "2025-11-26",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 8.9,
+      "raw_delhi_change_pct": -15.5
+     },
+     {
+      "date": "2025-12-13",
+      "action": "invoked",
+      "stage": 4,
+      "change_pct": 27.8,
+      "raw_delhi_change_pct": 28.4
+     },
+     {
+      "date": "2025-12-24",
+      "action": "revoked",
+      "stage": 4,
+      "change_pct": -5.7,
+      "raw_delhi_change_pct": -1.9
+     },
+     {
+      "date": "2026-01-02",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -6.5,
+      "raw_delhi_change_pct": -34.2
+     },
+     {
+      "date": "2026-11-06",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -18.1,
+      "raw_delhi_change_pct": 33.2
+     },
+     {
+      "date": "2026-11-17",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -3.4,
+      "raw_delhi_change_pct": -21.1
+     }
+    ],
+    "placebo_dates": 450
+   }
+  },
+  "NO2": {
+   "3": {
+    "summary": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 15.2,
+      "ordinary_dates_range_pct": [
+       -16.8,
+       18.8
+      ],
+      "p_value": 0.163,
+      "smallest_detectable_change_pct": 26.1
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 6.1,
+      "ordinary_dates_range_pct": [
+       -16.8,
+       18.8
+      ],
+      "p_value": 0.529,
+      "smallest_detectable_change_pct": 26.1
+     }
+    },
+    "events": [
+     {
+      "date": "2021-11-16",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 1.1,
+      "raw_delhi_change_pct": -1.8
+     },
+     {
+      "date": "2025-11-11",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 74.7,
+      "raw_delhi_change_pct": 10.2
+     },
+     {
+      "date": "2025-11-26",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 20.3,
+      "raw_delhi_change_pct": 0.1
+     },
+     {
+      "date": "2025-12-13",
+      "action": "invoked",
+      "stage": 4,
+      "change_pct": 17.9,
+      "raw_delhi_change_pct": -11.4
+     },
+     {
+      "date": "2025-12-24",
+      "action": "revoked",
+      "stage": 4,
+      "change_pct": 3.3,
+      "raw_delhi_change_pct": 13.2
+     },
+     {
+      "date": "2026-01-02",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -16.5,
+      "raw_delhi_change_pct": -19.6
+     },
+     {
+      "date": "2026-11-06",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -15.4,
+      "raw_delhi_change_pct": -17.4
+     },
+     {
+      "date": "2026-11-17",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 22.2,
+      "raw_delhi_change_pct": 32.6
+     }
+    ],
+    "placebo_dates": 449
+   },
+   "7": {
+    "summary": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 10.1,
+      "ordinary_dates_range_pct": [
+       -15.7,
+       15.5
+      ],
+      "p_value": 0.223,
+      "smallest_detectable_change_pct": 23.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 6.9,
+      "ordinary_dates_range_pct": [
+       -15.7,
+       15.5
+      ],
+      "p_value": 0.364,
+      "smallest_detectable_change_pct": 23.6
+     }
+    },
+    "events": [
+     {
+      "date": "2021-11-16",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 8.2,
+      "raw_delhi_change_pct": -9.4
+     },
+     {
+      "date": "2025-11-11",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": 71.1,
+      "raw_delhi_change_pct": 29.3
+     },
+     {
+      "date": "2025-11-26",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 30.4,
+      "raw_delhi_change_pct": -1.1
+     },
+     {
+      "date": "2025-12-13",
+      "action": "invoked",
+      "stage": 4,
+      "change_pct": -1.9,
+      "raw_delhi_change_pct": -12.1
+     },
+     {
+      "date": "2025-12-24",
+      "action": "revoked",
+      "stage": 4,
+      "change_pct": 4.6,
+      "raw_delhi_change_pct": 8.1
+     },
+     {
+      "date": "2026-01-02",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": -14.6,
+      "raw_delhi_change_pct": -22.5
+     },
+     {
+      "date": "2026-11-06",
+      "action": "invoked",
+      "stage": 3,
+      "change_pct": -19.0,
+      "raw_delhi_change_pct": 0.7
+     },
+     {
+      "date": "2026-11-17",
+      "action": "revoked",
+      "stage": 3,
+      "change_pct": 12.0,
+      "raw_delhi_change_pct": 10.8
+     }
+    ],
+    "placebo_dates": 449
+   }
+  }
+ },
+ "variants": {
+  "PM2.5": {
+   "3": {
+    "all winters, weather removed": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 5.6,
+      "ordinary_dates_range_pct": [
+       -17.6,
+       23.2
+      ],
+      "p_value": 0.691,
+      "smallest_detectable_change_pct": 29.2
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -8.6,
+      "ordinary_dates_range_pct": [
+       -17.6,
+       23.2
+      ],
+      "p_value": 0.413,
+      "smallest_detectable_change_pct": 29.2
+     }
+    },
+    "all winters": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 9.6,
+      "ordinary_dates_range_pct": [
+       -18.4,
+       26.4
+      ],
+      "p_value": 0.564,
+      "smallest_detectable_change_pct": 31.2
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -3.2,
+      "ordinary_dates_range_pct": [
+       -18.4,
+       26.4
+      ],
+      "p_value": 0.695,
+      "smallest_detectable_change_pct": 31.2
+     }
+    },
+    "since 2025 only": {
+     "invoked": {
+      "events": 3,
+      "mean_change_pct": 8.4,
+      "ordinary_dates_range_pct": [
+       -13.9,
+       26.1
+      ],
+      "p_value": 0.688,
+      "smallest_detectable_change_pct": 27.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -3.2,
+      "ordinary_dates_range_pct": [
+       -11.6,
+       22.6
+      ],
+      "p_value": 0.492,
+      "smallest_detectable_change_pct": 24.3
+     }
+    }
+   },
+   "7": {
+    "all winters, weather removed": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 0.3,
+      "ordinary_dates_range_pct": [
+       -15.8,
+       19.0
+      ],
+      "p_value": 0.963,
+      "smallest_detectable_change_pct": 25.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -9.6,
+      "ordinary_dates_range_pct": [
+       -15.8,
+       19.0
+      ],
+      "p_value": 0.3,
+      "smallest_detectable_change_pct": 25.6
+     }
+    },
+    "all winters": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 5.9,
+      "ordinary_dates_range_pct": [
+       -14.5,
+       22.8
+      ],
+      "p_value": 0.81,
+      "smallest_detectable_change_pct": 26.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -4.2,
+      "ordinary_dates_range_pct": [
+       -14.5,
+       22.8
+      ],
+      "p_value": 0.514,
+      "smallest_detectable_change_pct": 26.6
+     }
+    },
+    "since 2025 only": {
+     "invoked": {
+      "events": 3,
+      "mean_change_pct": 8.4,
+      "ordinary_dates_range_pct": [
+       -11.2,
+       24.2
+      ],
+      "p_value": 0.769,
+      "smallest_detectable_change_pct": 24.8
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -4.2,
+      "ordinary_dates_range_pct": [
+       -9.1,
+       21.5
+      ],
+      "p_value": 0.299,
+      "smallest_detectable_change_pct": 21.9
+     }
+    }
+   }
+  },
+  "PM10": {
+   "3": {
+    "all winters, weather removed": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": -1.4,
+      "ordinary_dates_range_pct": [
+       -17.1,
+       21.1
+      ],
+      "p_value": 0.87,
+      "smallest_detectable_change_pct": 27.8
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 0.1,
+      "ordinary_dates_range_pct": [
+       -17.1,
+       21.1
+      ],
+      "p_value": 0.983,
+      "smallest_detectable_change_pct": 27.8
+     }
+    },
+    "all winters": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 1.5,
+      "ordinary_dates_range_pct": [
+       -17.8,
+       23.8
+      ],
+      "p_value": 0.965,
+      "smallest_detectable_change_pct": 29.8
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 2.3,
+      "ordinary_dates_range_pct": [
+       -17.8,
+       23.8
+      ],
+      "p_value": 0.907,
+      "smallest_detectable_change_pct": 29.8
+     }
+    },
+    "since 2025 only": {
+     "invoked": {
+      "events": 3,
+      "mean_change_pct": -4.6,
+      "ordinary_dates_range_pct": [
+       -12.3,
+       21.8
+      ],
+      "p_value": 0.42,
+      "smallest_detectable_change_pct": 24.4
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 2.3,
+      "ordinary_dates_range_pct": [
+       -10.3,
+       19.2
+      ],
+      "p_value": 0.924,
+      "smallest_detectable_change_pct": 21.6
+     }
+    }
+   },
+   "7": {
+    "all winters, weather removed": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 1.2,
+      "ordinary_dates_range_pct": [
+       -14.0,
+       15.5
+      ],
+      "p_value": 0.881,
+      "smallest_detectable_change_pct": 22.3
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -1.9,
+      "ordinary_dates_range_pct": [
+       -14.0,
+       15.5
+      ],
+      "p_value": 0.847,
+      "smallest_detectable_change_pct": 22.3
+     }
+    },
+    "all winters": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 5.0,
+      "ordinary_dates_range_pct": [
+       -13.5,
+       17.4
+      ],
+      "p_value": 0.664,
+      "smallest_detectable_change_pct": 22.9
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -0.6,
+      "ordinary_dates_range_pct": [
+       -13.5,
+       17.4
+      ],
+      "p_value": 0.869,
+      "smallest_detectable_change_pct": 22.9
+     }
+    },
+    "since 2025 only": {
+     "invoked": {
+      "events": 3,
+      "mean_change_pct": 4.5,
+      "ordinary_dates_range_pct": [
+       -9.8,
+       20.2
+      ],
+      "p_value": 0.955,
+      "smallest_detectable_change_pct": 21.7
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": -0.6,
+      "ordinary_dates_range_pct": [
+       -8.1,
+       18.0
+      ],
+      "p_value": 0.56,
+      "smallest_detectable_change_pct": 19.1
+     }
+    }
+   }
+  },
+  "NO2": {
+   "3": {
+    "all winters, weather removed": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 15.2,
+      "ordinary_dates_range_pct": [
+       -16.8,
+       18.8
+      ],
+      "p_value": 0.163,
+      "smallest_detectable_change_pct": 26.1
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 6.1,
+      "ordinary_dates_range_pct": [
+       -16.8,
+       18.8
+      ],
+      "p_value": 0.529,
+      "smallest_detectable_change_pct": 26.1
+     }
+    },
+    "all winters": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 18.1,
+      "ordinary_dates_range_pct": [
+       -16.8,
+       20.6
+      ],
+      "p_value": 0.138,
+      "smallest_detectable_change_pct": 27.3
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 8.5,
+      "ordinary_dates_range_pct": [
+       -16.8,
+       20.6
+      ],
+      "p_value": 0.465,
+      "smallest_detectable_change_pct": 27.3
+     }
+    },
+    "since 2025 only": {
+     "invoked": {
+      "events": 3,
+      "mean_change_pct": 22.0,
+      "ordinary_dates_range_pct": [
+       -16.7,
+       19.4
+      ],
+      "p_value": 0.064,
+      "smallest_detectable_change_pct": 26.4
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 8.5,
+      "ordinary_dates_range_pct": [
+       -14.5,
+       16.9
+      ],
+      "p_value": 0.375,
+      "smallest_detectable_change_pct": 23.3
+     }
+    }
+   },
+   "7": {
+    "all winters, weather removed": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 10.1,
+      "ordinary_dates_range_pct": [
+       -15.7,
+       15.5
+      ],
+      "p_value": 0.223,
+      "smallest_detectable_change_pct": 23.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 6.9,
+      "ordinary_dates_range_pct": [
+       -15.7,
+       15.5
+      ],
+      "p_value": 0.364,
+      "smallest_detectable_change_pct": 23.6
+     }
+    },
+    "all winters": {
+     "invoked": {
+      "events": 4,
+      "mean_change_pct": 14.1,
+      "ordinary_dates_range_pct": [
+       -14.9,
+       17.8
+      ],
+      "p_value": 0.164,
+      "smallest_detectable_change_pct": 24.2
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 7.6,
+      "ordinary_dates_range_pct": [
+       -14.9,
+       17.8
+      ],
+      "p_value": 0.424,
+      "smallest_detectable_change_pct": 24.2
+     }
+    },
+    "since 2025 only": {
+     "invoked": {
+      "events": 3,
+      "mean_change_pct": 15.6,
+      "ordinary_dates_range_pct": [
+       -14.4,
+       14.0
+      ],
+      "p_value": 0.079,
+      "smallest_detectable_change_pct": 21.6
+     },
+     "revoked": {
+      "events": 4,
+      "mean_change_pct": 7.6,
+      "ordinary_dates_range_pct": [
+       -12.6,
+       12.0
+      ],
+      "p_value": 0.294,
+      "smallest_detectable_change_pct": 19.0
+     }
+    }
+   }
+  }
+ }
+}

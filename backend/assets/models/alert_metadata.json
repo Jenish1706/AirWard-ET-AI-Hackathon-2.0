@@ -1,0 +1,56 @@
+{
+ "training_date": "2026-12-30",
+ "scored_from": "2026-07-23",
+ "scored_to": "2026-12-26",
+ "older_training_data": [
+  "2018-01-01",
+  "2022-12-31"
+ ],
+ "levels": {
+  "very_poor": {
+   "limit": 120.0,
+   "threshold": 0.17,
+   "warning_model": {
+    "events": 1413,
+    "caught_pct": 97.0,
+    "false_alarm_pct": 31.7,
+    "new_episodes": 285,
+    "new_caught_pct": 85.6
+   },
+   "repeat_yesterday": {
+    "events": 1413,
+    "caught_pct": 79.8,
+    "false_alarm_pct": 15.2,
+    "new_episodes": 285,
+    "new_caught_pct": 0.0
+   }
+  },
+  "severe": {
+   "limit": 250.0,
+   "threshold": 0.07,
+   "warning_model": {
+    "events": 205,
+    "caught_pct": 96.6,
+    "false_alarm_pct": 77.1,
+    "new_episodes": 89,
+    "new_caught_pct": 92.1
+   },
+   "repeat_yesterday": {
+    "events": 205,
+    "caught_pct": 56.6,
+    "false_alarm_pct": 41.4,
+    "new_episodes": 89,
+    "new_caught_pct": 0.0
+   },
+   "firm_threshold": 0.5,
+   "firm_warning": {
+    "events": 205,
+    "caught_pct": 73.2,
+    "false_alarm_pct": 47.2,
+    "new_episodes": 89,
+    "new_caught_pct": 48.3,
+    "false_still_very_poor_pct": 99.3
+   }
+  }
+ }
+}

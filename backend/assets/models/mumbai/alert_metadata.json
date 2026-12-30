@@ -1,0 +1,29 @@
+{
+ "training_date": "2026-12-30",
+ "scored_from": "2026-07-23",
+ "scored_to": "2026-12-26",
+ "older_training_data": [
+  "2018-01-01",
+  "2022-12-31"
+ ],
+ "levels": {
+  "poor": {
+   "limit": 90.0,
+   "threshold": 0.06,
+   "warning_model": {
+    "events": 82,
+    "caught_pct": 91.5,
+    "false_alarm_pct": 77.3,
+    "new_episodes": 50,
+    "new_caught_pct": 86.0
+   },
+   "repeat_yesterday": {
+    "events": 82,
+    "caught_pct": 39.0,
+    "false_alarm_pct": 54.3,
+    "new_episodes": 50,
+    "new_caught_pct": 0.0
+   }
+  }
+ }
+}
